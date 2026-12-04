@@ -2,7 +2,7 @@
 
 ## Data Scientist & Software Developer
 
-Sou Graduado em Ciência de Dados e desenvolvedor focado em soluções de Engenharia de Dados, Web Scraping e Análise Geoespacial. Atuo como Cientista de Dados na iNectar Software.
+Sou Cientista de Dados e Desenvolvedor focado em soluções de Engenharia de Dados, Web Scraping e Análise Geoespacial na iNectar Software.
 
 Tenho experiência prática na construção de crawlers de larga escala, processamento de grandes volumes de dados (Parquet/CSV) e implantação de serviços em nuvem utilizando AWS e Microsoft Azure.
 
